@@ -1,0 +1,694 @@
+,Timestamp,Label,Full label,MetricValue
+0,2026-07-13 18:54:00,resize_goodput,us-east-1:resize_goodput,1.6333333333333333
+1,2026-07-13 18:54:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+2,2026-07-13 18:54:00,grayscale_goodut,us-east-1:grayscale_goodut,1.8833333333333333
+3,2026-07-13 18:54:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+4,2026-07-13 18:54:00,relativeS3_graycale,us-east-1:relativeS3_graycale,0.2833333333333333
+5,2026-07-13 18:54:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+6,2026-07-13 18:54:00,relativeS3_detect,us-east-1:relativeS3_detect,0.25
+7,2026-07-13 18:54:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+8,2026-07-13 18:54:00,detect_goodput,us-east-1:detect_goodput,1.2
+9,2026-07-13 18:54:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+10,2026-07-13 18:54:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,113.0
+11,2026-07-13 18:54:00,relativeInv_detect,us-east-1:relativeInv_detect,1.2
+12,2026-07-13 18:54:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,98.0
+13,2026-07-13 18:54:00,relativeInv_resize,us-east-1:relativeInv_resize,1.6333333333333333
+14,2026-07-13 18:54:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,72.0
+15,2026-07-13 18:54:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,17.0
+16,2026-07-13 18:54:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,13.0
+17,2026-07-13 18:54:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,1.8833333333333333
+18,2026-07-13 18:54:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+19,2026-07-13 18:54:00,relativeS3_resize,us-east-1:relativeS3_resize,0.2166666666666666
+20,2026-07-13 18:54:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,15.0
+21,2026-07-13 18:55:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+22,2026-07-13 18:55:00,grayscale_goodut,us-east-1:grayscale_goodut,8.15
+23,2026-07-13 18:55:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,279.0
+24,2026-07-13 18:55:00,relativeS3_graycale,us-east-1:relativeS3_graycale,4.0
+25,2026-07-13 18:55:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+26,2026-07-13 18:55:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+27,2026-07-13 18:55:00,relativeInv_resize,us-east-1:relativeInv_resize,6.85
+28,2026-07-13 18:55:00,relativeS3_detect,us-east-1:relativeS3_detect,2.35
+29,2026-07-13 18:55:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,223.0
+30,2026-07-13 18:55:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,240.0
+31,2026-07-13 18:55:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+32,2026-07-13 18:55:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,411.0
+33,2026-07-13 18:55:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,141.0
+34,2026-07-13 18:55:00,relativeS3_resize,us-east-1:relativeS3_resize,3.716666666666667
+35,2026-07-13 18:55:00,resize_goodput,us-east-1:resize_goodput,6.85
+36,2026-07-13 18:55:00,relativeInv_detect,us-east-1:relativeInv_detect,4.65
+37,2026-07-13 18:55:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+38,2026-07-13 18:55:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,8.15
+39,2026-07-13 18:55:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,489.0
+40,2026-07-13 18:55:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+41,2026-07-13 18:55:00,detect_goodput,us-east-1:detect_goodput,4.65
+42,2026-07-13 18:56:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,704.0
+43,2026-07-13 18:56:00,grayscale_goodut,us-east-1:grayscale_goodut,11.733333333333333
+44,2026-07-13 18:56:00,relativeInv_resize,us-east-1:relativeInv_resize,11.033333333333331
+45,2026-07-13 18:56:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,11.733333333333333
+46,2026-07-13 18:56:00,relativeS3_graycale,us-east-1:relativeS3_graycale,10.816666666666666
+47,2026-07-13 18:56:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,549.0
+48,2026-07-13 18:56:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+49,2026-07-13 18:56:00,resize_goodput,us-east-1:resize_goodput,11.033333333333331
+50,2026-07-13 18:56:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+51,2026-07-13 18:56:00,detect_goodput,us-east-1:detect_goodput,7.116666666666666
+52,2026-07-13 18:56:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+53,2026-07-13 18:56:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,427.0
+54,2026-07-13 18:56:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,649.0
+55,2026-07-13 18:56:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+56,2026-07-13 18:56:00,relativeS3_detect,us-east-1:relativeS3_detect,6.733333333333333
+57,2026-07-13 18:56:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,404.0
+58,2026-07-13 18:56:00,relativeS3_resize,us-east-1:relativeS3_resize,9.15
+59,2026-07-13 18:56:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+60,2026-07-13 18:56:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+61,2026-07-13 18:56:00,relativeInv_detect,us-east-1:relativeInv_detect,7.116666666666666
+62,2026-07-13 18:56:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,662.0
+63,2026-07-13 18:57:00,relativeInv_resize,us-east-1:relativeInv_resize,21.533333333333335
+64,2026-07-13 18:57:00,relativeS3_resize,us-east-1:relativeS3_resize,13.183333333333334
+65,2026-07-13 18:57:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,791.0
+66,2026-07-13 18:57:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+67,2026-07-13 18:57:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,1292.0
+68,2026-07-13 18:57:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,25.6
+69,2026-07-13 18:57:00,resize_goodput,us-east-1:resize_goodput,19.3
+70,2026-07-13 18:57:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,927.0
+71,2026-07-13 18:57:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+72,2026-07-13 18:57:00,relativeS3_graycale,us-east-1:relativeS3_graycale,14.85
+73,2026-07-13 18:57:00,relativeS3_detect,us-east-1:relativeS3_detect,8.333333333333334
+74,2026-07-13 18:57:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,1.0
+75,2026-07-13 18:57:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+76,2026-07-13 18:57:00,relativeInv_detect,us-east-1:relativeInv_detect,15.45
+77,2026-07-13 18:57:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,1536.0
+78,2026-07-13 18:57:00,grayscale_goodut,us-east-1:grayscale_goodut,25.6
+79,2026-07-13 18:57:00,detect_goodput,us-east-1:detect_goodput,15.45
+80,2026-07-13 18:57:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,500.0
+81,2026-07-13 18:57:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+82,2026-07-13 18:57:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,891.0
+83,2026-07-13 18:57:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,133.0
+84,2026-07-13 18:58:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1309.0
+85,2026-07-13 18:58:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+86,2026-07-13 18:58:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2129.0
+87,2026-07-13 18:58:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+88,2026-07-13 18:58:00,detect_goodput,us-east-1:detect_goodput,25.4
+89,2026-07-13 18:58:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,54.0
+90,2026-07-13 18:58:00,relativeS3_detect,us-east-1:relativeS3_detect,21.816666666666663
+91,2026-07-13 18:58:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,1.0
+92,2026-07-13 18:58:00,grayscale_goodut,us-east-1:grayscale_goodut,39.583333333333336
+93,2026-07-13 18:58:00,relativeInv_resize,us-east-1:relativeInv_resize,36.06666666666667
+94,2026-07-13 18:58:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+95,2026-07-13 18:58:00,relativeS3_resize,us-east-1:relativeS3_resize,31.816666666666663
+96,2026-07-13 18:58:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2164.0
+97,2026-07-13 18:58:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,39.583333333333336
+98,2026-07-13 18:58:00,resize_goodput,us-east-1:resize_goodput,35.15
+99,2026-07-13 18:58:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1524.0
+100,2026-07-13 18:58:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+101,2026-07-13 18:58:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,1909.0
+102,2026-07-13 18:58:00,relativeInv_detect,us-east-1:relativeInv_detect,25.4
+103,2026-07-13 18:58:00,relativeS3_graycale,us-east-1:relativeS3_graycale,35.483333333333334
+104,2026-07-13 18:58:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2375.0
+105,2026-07-13 18:59:00,resize_goodput,us-east-1:resize_goodput,34.36666666666667
+106,2026-07-13 18:59:00,relativeS3_resize,us-east-1:relativeS3_resize,34.8
+107,2026-07-13 18:59:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,24.0
+108,2026-07-13 18:59:00,detect_goodput,us-east-1:detect_goodput,25.216666666666665
+109,2026-07-13 18:59:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1513.0
+110,2026-07-13 18:59:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+111,2026-07-13 18:59:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,3.0
+112,2026-07-13 18:59:00,relativeInv_resize,us-east-1:relativeInv_resize,34.81666666666667
+113,2026-07-13 18:59:00,relativeS3_detect,us-east-1:relativeS3_detect,25.65
+114,2026-07-13 18:59:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+115,2026-07-13 18:59:00,relativeInv_detect,us-east-1:relativeInv_detect,25.216666666666665
+116,2026-07-13 18:59:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1539.0
+117,2026-07-13 18:59:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+118,2026-07-13 18:59:00,relativeS3_graycale,us-east-1:relativeS3_graycale,40.266666666666666
+119,2026-07-13 18:59:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2416.0
+120,2026-07-13 18:59:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2089.0
+121,2026-07-13 18:59:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+122,2026-07-13 18:59:00,grayscale_goodut,us-east-1:grayscale_goodut,39.483333333333334
+123,2026-07-13 18:59:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2369.0
+124,2026-07-13 18:59:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,2088.0
+125,2026-07-13 18:59:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,39.483333333333334
+126,2026-07-13 19:00:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1537.0
+127,2026-07-13 19:00:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+128,2026-07-13 19:00:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2413.0
+129,2026-07-13 19:00:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,40.21666666666667
+130,2026-07-13 19:00:00,relativeInv_detect,us-east-1:relativeInv_detect,25.616666666666667
+131,2026-07-13 19:00:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+132,2026-07-13 19:00:00,detect_goodput,us-east-1:detect_goodput,25.616666666666667
+133,2026-07-13 19:00:00,relativeS3_resize,us-east-1:relativeS3_resize,35.53333333333333
+134,2026-07-13 19:00:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2060.0
+135,2026-07-13 19:00:00,resize_goodput,us-east-1:resize_goodput,34.15
+136,2026-07-13 19:00:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1506.0
+137,2026-07-13 19:00:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+138,2026-07-13 19:00:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,1.0
+139,2026-07-13 19:00:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,10.0
+140,2026-07-13 19:00:00,relativeS3_detect,us-east-1:relativeS3_detect,25.1
+141,2026-07-13 19:00:00,grayscale_goodut,us-east-1:grayscale_goodut,40.21666666666667
+142,2026-07-13 19:00:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2352.0
+143,2026-07-13 19:00:00,relativeInv_resize,us-east-1:relativeInv_resize,34.333333333333336
+144,2026-07-13 19:00:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,2132.0
+145,2026-07-13 19:00:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+146,2026-07-13 19:00:00,relativeS3_graycale,us-east-1:relativeS3_graycale,39.2
+147,2026-07-13 19:01:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2220.0
+148,2026-07-13 19:01:00,detect_goodput,us-east-1:detect_goodput,16.383333333333333
+149,2026-07-13 19:01:00,relativeS3_detect,us-east-1:relativeS3_detect,23.316666666666663
+150,2026-07-13 19:01:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,1899.0
+151,2026-07-13 19:01:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+152,2026-07-13 19:01:00,relativeS3_graycale,us-east-1:relativeS3_graycale,37.0
+153,2026-07-13 19:01:00,relativeS3_resize,us-east-1:relativeS3_resize,31.65
+154,2026-07-13 19:01:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+155,2026-07-13 19:01:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,62.0
+156,2026-07-13 19:01:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,1451.0
+157,2026-07-13 19:01:00,relativeInv_resize,us-east-1:relativeInv_resize,24.183333333333337
+158,2026-07-13 19:01:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1399.0
+159,2026-07-13 19:01:00,grayscale_goodut,us-east-1:grayscale_goodut,26.283333333333335
+160,2026-07-13 19:01:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,1577.0
+161,2026-07-13 19:01:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,983.0
+162,2026-07-13 19:01:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+163,2026-07-13 19:01:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+164,2026-07-13 19:01:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+165,2026-07-13 19:01:00,relativeInv_detect,us-east-1:relativeInv_detect,16.383333333333333
+166,2026-07-13 19:01:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,26.283333333333335
+167,2026-07-13 19:01:00,resize_goodput,us-east-1:resize_goodput,23.15
+168,2026-07-13 19:02:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,702.0
+169,2026-07-13 19:02:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+170,2026-07-13 19:02:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+171,2026-07-13 19:02:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,11.7
+172,2026-07-13 19:02:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,974.0
+173,2026-07-13 19:02:00,resize_goodput,us-east-1:resize_goodput,10.766666666666667
+174,2026-07-13 19:02:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,911.0
+175,2026-07-13 19:02:00,relativeS3_graycale,us-east-1:relativeS3_graycale,16.233333333333334
+176,2026-07-13 19:02:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,647.0
+177,2026-07-13 19:02:00,relativeInv_resize,us-east-1:relativeInv_resize,10.783333333333331
+178,2026-07-13 19:02:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,640.0
+179,2026-07-13 19:02:00,relativeS3_detect,us-east-1:relativeS3_detect,10.666666666666666
+180,2026-07-13 19:02:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,441.0
+181,2026-07-13 19:02:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+182,2026-07-13 19:02:00,detect_goodput,us-east-1:detect_goodput,7.35
+183,2026-07-13 19:02:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+184,2026-07-13 19:02:00,relativeInv_detect,us-east-1:relativeInv_detect,7.35
+185,2026-07-13 19:02:00,grayscale_goodut,us-east-1:grayscale_goodut,11.7
+186,2026-07-13 19:02:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+187,2026-07-13 19:02:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,1.0
+188,2026-07-13 19:02:00,relativeS3_resize,us-east-1:relativeS3_resize,15.183333333333334
+189,2026-07-13 19:03:00,relativeS3_detect,us-east-1:relativeS3_detect,6.95
+190,2026-07-13 19:03:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+191,2026-07-13 19:03:00,relativeS3_graycale,us-east-1:relativeS3_graycale,11.3
+192,2026-07-13 19:03:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,457.0
+193,2026-07-13 19:03:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,7.966666666666667
+194,2026-07-13 19:03:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,304.0
+195,2026-07-13 19:03:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+196,2026-07-13 19:03:00,grayscale_goodut,us-east-1:grayscale_goodut,7.966666666666667
+197,2026-07-13 19:03:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+198,2026-07-13 19:03:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,678.0
+199,2026-07-13 19:03:00,relativeInv_resize,us-east-1:relativeInv_resize,7.616666666666666
+200,2026-07-13 19:03:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,417.0
+201,2026-07-13 19:03:00,relativeInv_detect,us-east-1:relativeInv_detect,5.066666666666666
+202,2026-07-13 19:03:00,resize_goodput,us-east-1:resize_goodput,7.616666666666666
+203,2026-07-13 19:03:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+204,2026-07-13 19:03:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+205,2026-07-13 19:03:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,584.0
+206,2026-07-13 19:03:00,detect_goodput,us-east-1:detect_goodput,5.066666666666666
+207,2026-07-13 19:03:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,478.0
+208,2026-07-13 19:03:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+209,2026-07-13 19:03:00,relativeS3_resize,us-east-1:relativeS3_resize,9.733333333333333
+210,2026-07-13 19:04:00,relativeInv_detect,us-east-1:relativeInv_detect,1.1833333333333331
+211,2026-07-13 19:04:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,110.0
+212,2026-07-13 19:04:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,299.0
+213,2026-07-13 19:04:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,172.0
+214,2026-07-13 19:04:00,relativeInv_resize,us-east-1:relativeInv_resize,1.8333333333333333
+215,2026-07-13 19:04:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,71.0
+216,2026-07-13 19:04:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,278.0
+217,2026-07-13 19:04:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+218,2026-07-13 19:04:00,relativeS3_graycale,us-east-1:relativeS3_graycale,4.633333333333334
+219,2026-07-13 19:04:00,detect_goodput,us-east-1:detect_goodput,1.1833333333333331
+220,2026-07-13 19:04:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+221,2026-07-13 19:04:00,grayscale_goodut,us-east-1:grayscale_goodut,2.2
+222,2026-07-13 19:04:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+223,2026-07-13 19:04:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+224,2026-07-13 19:04:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+225,2026-07-13 19:04:00,relativeS3_detect,us-east-1:relativeS3_detect,2.8666666666666667
+226,2026-07-13 19:04:00,resize_goodput,us-east-1:resize_goodput,1.8333333333333333
+227,2026-07-13 19:04:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+228,2026-07-13 19:04:00,relativeS3_resize,us-east-1:relativeS3_resize,4.983333333333333
+229,2026-07-13 19:04:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,132.0
+230,2026-07-13 19:04:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,2.2
+231,2026-07-13 19:05:00,relativeS3_detect,us-east-1:relativeS3_detect,0.6
+232,2026-07-13 19:05:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,36.0
+233,2026-07-13 19:05:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,44.0
+234,2026-07-13 19:05:00,relativeS3_resize,us-east-1:relativeS3_resize,0.6
+235,2026-07-13 19:05:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,36.0
+236,2026-07-13 19:05:00,relativeS3_graycale,us-east-1:relativeS3_graycale,0.7333333333333333
+237,2026-07-13 19:25:00,grayscale_goodut,us-east-1:grayscale_goodut,2.966666666666667
+238,2026-07-13 19:25:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+239,2026-07-13 19:25:00,relativeInv_resize,us-east-1:relativeInv_resize,2.3
+240,2026-07-13 19:25:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+241,2026-07-13 19:25:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+242,2026-07-13 19:25:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,138.0
+243,2026-07-13 19:25:00,resize_goodput,us-east-1:resize_goodput,2.3
+244,2026-07-13 19:25:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,2.966666666666667
+245,2026-07-13 19:25:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,178.0
+246,2026-07-13 19:25:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+247,2026-07-13 19:25:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,38.0
+248,2026-07-13 19:25:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,71.0
+249,2026-07-13 19:25:00,relativeS3_graycale,us-east-1:relativeS3_graycale,1.1833333333333331
+250,2026-07-13 19:25:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,106.0
+251,2026-07-13 19:25:00,relativeS3_detect,us-east-1:relativeS3_detect,0.4666666666666667
+252,2026-07-13 19:25:00,detect_goodput,us-east-1:detect_goodput,1.7666666666666666
+253,2026-07-13 19:25:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+254,2026-07-13 19:25:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+255,2026-07-13 19:25:00,relativeInv_detect,us-east-1:relativeInv_detect,1.7666666666666666
+256,2026-07-13 19:25:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,28.0
+257,2026-07-13 19:25:00,relativeS3_resize,us-east-1:relativeS3_resize,0.6333333333333333
+258,2026-07-13 19:26:00,relativeInv_resize,us-east-1:relativeInv_resize,9.066666666666666
+259,2026-07-13 19:26:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,544.0
+260,2026-07-13 19:26:00,relativeS3_graycale,us-east-1:relativeS3_graycale,4.983333333333333
+261,2026-07-13 19:26:00,grayscale_goodut,us-east-1:grayscale_goodut,9.15
+262,2026-07-13 19:26:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+263,2026-07-13 19:26:00,detect_goodput,us-east-1:detect_goodput,5.683333333333334
+264,2026-07-13 19:26:00,relativeS3_resize,us-east-1:relativeS3_resize,4.85
+265,2026-07-13 19:26:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+266,2026-07-13 19:26:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,291.0
+267,2026-07-13 19:26:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,9.15
+268,2026-07-13 19:26:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+269,2026-07-13 19:26:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,549.0
+270,2026-07-13 19:26:00,resize_goodput,us-east-1:resize_goodput,9.066666666666666
+271,2026-07-13 19:26:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,299.0
+272,2026-07-13 19:26:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,341.0
+273,2026-07-13 19:26:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+274,2026-07-13 19:26:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,206.0
+275,2026-07-13 19:26:00,relativeS3_detect,us-east-1:relativeS3_detect,3.433333333333333
+276,2026-07-13 19:26:00,relativeInv_detect,us-east-1:relativeInv_detect,5.683333333333334
+277,2026-07-13 19:26:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+278,2026-07-13 19:26:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+279,2026-07-13 19:27:00,grayscale_goodut,us-east-1:grayscale_goodut,12.466666666666669
+280,2026-07-13 19:27:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+281,2026-07-13 19:27:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,414.0
+282,2026-07-13 19:27:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+283,2026-07-13 19:27:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,589.0
+284,2026-07-13 19:27:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+285,2026-07-13 19:27:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+286,2026-07-13 19:27:00,detect_goodput,us-east-1:detect_goodput,7.933333333333334
+287,2026-07-13 19:27:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,703.0
+288,2026-07-13 19:27:00,resize_goodput,us-east-1:resize_goodput,9.816666666666666
+289,2026-07-13 19:27:00,relativeS3_detect,us-east-1:relativeS3_detect,6.9
+290,2026-07-13 19:27:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,748.0
+291,2026-07-13 19:27:00,relativeS3_resize,us-east-1:relativeS3_resize,10.45
+292,2026-07-13 19:27:00,relativeInv_detect,us-east-1:relativeInv_detect,7.933333333333334
+293,2026-07-13 19:27:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+294,2026-07-13 19:27:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,476.0
+295,2026-07-13 19:27:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,627.0
+296,2026-07-13 19:27:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+297,2026-07-13 19:27:00,relativeS3_graycale,us-east-1:relativeS3_graycale,11.716666666666669
+298,2026-07-13 19:27:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,12.466666666666669
+299,2026-07-13 19:27:00,relativeInv_resize,us-east-1:relativeInv_resize,9.816666666666666
+300,2026-07-13 19:28:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,1656.0
+301,2026-07-13 19:28:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+302,2026-07-13 19:28:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,8.0
+303,2026-07-13 19:28:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,1880.0
+304,2026-07-13 19:28:00,relativeS3_resize,us-east-1:relativeS3_resize,15.3
+305,2026-07-13 19:28:00,resize_goodput,us-east-1:resize_goodput,27.466666666666665
+306,2026-07-13 19:28:00,detect_goodput,us-east-1:detect_goodput,20.05
+307,2026-07-13 19:28:00,relativeInv_detect,us-east-1:relativeInv_detect,20.05
+308,2026-07-13 19:28:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+309,2026-07-13 19:28:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,717.0
+310,2026-07-13 19:28:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,31.333333333333332
+311,2026-07-13 19:28:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,1130.0
+312,2026-07-13 19:28:00,relativeS3_detect,us-east-1:relativeS3_detect,11.95
+313,2026-07-13 19:28:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,918.0
+314,2026-07-13 19:28:00,relativeInv_resize,us-east-1:relativeInv_resize,27.6
+315,2026-07-13 19:28:00,grayscale_goodut,us-east-1:grayscale_goodut,31.333333333333332
+316,2026-07-13 19:28:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+317,2026-07-13 19:28:00,relativeS3_graycale,us-east-1:relativeS3_graycale,18.833333333333332
+318,2026-07-13 19:28:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+319,2026-07-13 19:28:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1203.0
+320,2026-07-13 19:28:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+321,2026-07-13 19:29:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+322,2026-07-13 19:29:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,12.0
+323,2026-07-13 19:29:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+324,2026-07-13 19:29:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1481.0
+325,2026-07-13 19:29:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,1.0
+326,2026-07-13 19:29:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2090.0
+327,2026-07-13 19:29:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,1978.0
+328,2026-07-13 19:29:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+329,2026-07-13 19:29:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2397.0
+330,2026-07-13 19:29:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+331,2026-07-13 19:29:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1467.0
+332,2026-07-13 19:29:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2257.0
+333,2026-07-13 19:29:00,relativeInv_detect,us-east-1:relativeInv_detect,24.683333333333337
+334,2026-07-13 19:29:00,relativeS3_graycale,us-east-1:relativeS3_graycale,37.61666666666667
+335,2026-07-13 19:29:00,relativeS3_detect,us-east-1:relativeS3_detect,24.45
+336,2026-07-13 19:29:00,relativeS3_resize,us-east-1:relativeS3_resize,32.96666666666667
+337,2026-07-13 19:29:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,39.95
+338,2026-07-13 19:29:00,relativeInv_resize,us-east-1:relativeInv_resize,34.833333333333336
+339,2026-07-13 19:29:00,detect_goodput,us-east-1:detect_goodput,24.683333333333337
+340,2026-07-13 19:29:00,resize_goodput,us-east-1:resize_goodput,34.61666666666667
+341,2026-07-13 19:29:00,grayscale_goodut,us-east-1:grayscale_goodut,39.95
+342,2026-07-13 19:30:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+343,2026-07-13 19:30:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+344,2026-07-13 19:30:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1509.0
+345,2026-07-13 19:30:00,grayscale_goodut,us-east-1:grayscale_goodut,41.36666666666667
+346,2026-07-13 19:30:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2429.0
+347,2026-07-13 19:30:00,relativeInv_resize,us-east-1:relativeInv_resize,34.38333333333333
+348,2026-07-13 19:30:00,relativeS3_graycale,us-east-1:relativeS3_graycale,40.483333333333334
+349,2026-07-13 19:30:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,1.0
+350,2026-07-13 19:30:00,detect_goodput,us-east-1:detect_goodput,25.15
+351,2026-07-13 19:30:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,9.0
+352,2026-07-13 19:30:00,resize_goodput,us-east-1:resize_goodput,34.21666666666667
+353,2026-07-13 19:30:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,2081.0
+354,2026-07-13 19:30:00,relativeInv_detect,us-east-1:relativeInv_detect,25.15
+355,2026-07-13 19:30:00,relativeS3_detect,us-east-1:relativeS3_detect,25.333333333333332
+356,2026-07-13 19:30:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1520.0
+357,2026-07-13 19:30:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2482.0
+358,2026-07-13 19:30:00,relativeS3_resize,us-east-1:relativeS3_resize,34.68333333333333
+359,2026-07-13 19:30:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2063.0
+360,2026-07-13 19:30:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+361,2026-07-13 19:30:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+362,2026-07-13 19:30:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,41.36666666666667
+363,2026-07-13 19:31:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,2144.0
+364,2026-07-13 19:31:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2417.0
+365,2026-07-13 19:31:00,relativeS3_resize,us-east-1:relativeS3_resize,35.733333333333334
+366,2026-07-13 19:31:00,relativeS3_graycale,us-east-1:relativeS3_graycale,39.93333333333333
+367,2026-07-13 19:31:00,relativeInv_resize,us-east-1:relativeInv_resize,35.28333333333333
+368,2026-07-13 19:31:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,40.28333333333333
+369,2026-07-13 19:31:00,resize_goodput,us-east-1:resize_goodput,34.15
+370,2026-07-13 19:31:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2117.0
+371,2026-07-13 19:31:00,relativeS3_detect,us-east-1:relativeS3_detect,23.433333333333337
+372,2026-07-13 19:31:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1433.0
+373,2026-07-13 19:31:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+374,2026-07-13 19:31:00,relativeInv_detect,us-east-1:relativeInv_detect,23.883333333333333
+375,2026-07-13 19:31:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+376,2026-07-13 19:31:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+377,2026-07-13 19:31:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,66.0
+378,2026-07-13 19:31:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1406.0
+379,2026-07-13 19:31:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+380,2026-07-13 19:31:00,detect_goodput,us-east-1:detect_goodput,23.883333333333333
+381,2026-07-13 19:31:00,grayscale_goodut,us-east-1:grayscale_goodut,40.28333333333333
+382,2026-07-13 19:31:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,2.0
+383,2026-07-13 19:31:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2396.0
+384,2026-07-13 19:32:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2120.0
+385,2026-07-13 19:32:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+386,2026-07-13 19:32:00,relativeS3_detect,us-east-1:relativeS3_detect,19.933333333333337
+387,2026-07-13 19:32:00,relativeInv_detect,us-east-1:relativeInv_detect,12.233333333333333
+388,2026-07-13 19:32:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1196.0
+389,2026-07-13 19:32:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,19.0
+390,2026-07-13 19:32:00,resize_goodput,us-east-1:resize_goodput,17.766666666666666
+391,2026-07-13 19:32:00,grayscale_goodut,us-east-1:grayscale_goodut,20.95
+392,2026-07-13 19:32:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,734.0
+393,2026-07-13 19:32:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+394,2026-07-13 19:32:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+395,2026-07-13 19:32:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,1086.0
+396,2026-07-13 19:32:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,20.95
+397,2026-07-13 19:32:00,relativeS3_graycale,us-east-1:relativeS3_graycale,35.333333333333336
+398,2026-07-13 19:32:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,1.0
+399,2026-07-13 19:32:00,relativeInv_resize,us-east-1:relativeInv_resize,18.1
+400,2026-07-13 19:32:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+401,2026-07-13 19:32:00,detect_goodput,us-east-1:detect_goodput,12.233333333333333
+402,2026-07-13 19:32:00,relativeS3_resize,us-east-1:relativeS3_resize,29.283333333333335
+403,2026-07-13 19:32:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,1757.0
+404,2026-07-13 19:32:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,1257.0
+405,2026-07-13 19:33:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+406,2026-07-13 19:33:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+407,2026-07-13 19:33:00,grayscale_goodut,us-east-1:grayscale_goodut,12.183333333333334
+408,2026-07-13 19:33:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,731.0
+409,2026-07-13 19:33:00,relativeInv_detect,us-east-1:relativeInv_detect,7.1
+410,2026-07-13 19:33:00,resize_goodput,us-east-1:resize_goodput,10.65
+411,2026-07-13 19:33:00,relativeS3_resize,us-east-1:relativeS3_resize,12.05
+412,2026-07-13 19:33:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,12.183333333333334
+413,2026-07-13 19:33:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+414,2026-07-13 19:33:00,relativeS3_detect,us-east-1:relativeS3_detect,8.466666666666667
+415,2026-07-13 19:33:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,832.0
+416,2026-07-13 19:33:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,639.0
+417,2026-07-13 19:33:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,508.0
+418,2026-07-13 19:33:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+419,2026-07-13 19:33:00,relativeInv_resize,us-east-1:relativeInv_resize,10.65
+420,2026-07-13 19:33:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+421,2026-07-13 19:33:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,723.0
+422,2026-07-13 19:33:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+423,2026-07-13 19:33:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,426.0
+424,2026-07-13 19:33:00,relativeS3_graycale,us-east-1:relativeS3_graycale,13.866666666666667
+425,2026-07-13 19:33:00,detect_goodput,us-east-1:detect_goodput,7.1
+426,2026-07-13 19:34:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+427,2026-07-13 19:34:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+428,2026-07-13 19:34:00,relativeS3_detect,us-east-1:relativeS3_detect,6.216666666666667
+429,2026-07-13 19:34:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,348.0
+430,2026-07-13 19:34:00,relativeS3_graycale,us-east-1:relativeS3_graycale,10.116666666666667
+431,2026-07-13 19:34:00,detect_goodput,us-east-1:detect_goodput,3.8666666666666663
+432,2026-07-13 19:34:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+433,2026-07-13 19:34:00,resize_goodput,us-east-1:resize_goodput,5.8
+434,2026-07-13 19:34:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,375.0
+435,2026-07-13 19:34:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+436,2026-07-13 19:34:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+437,2026-07-13 19:34:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,373.0
+438,2026-07-13 19:34:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,588.0
+439,2026-07-13 19:34:00,relativeInv_resize,us-east-1:relativeInv_resize,5.8
+440,2026-07-13 19:34:00,relativeInv_detect,us-east-1:relativeInv_detect,3.8666666666666663
+441,2026-07-13 19:34:00,relativeS3_resize,us-east-1:relativeS3_resize,9.8
+442,2026-07-13 19:34:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,607.0
+443,2026-07-13 19:34:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,232.0
+444,2026-07-13 19:34:00,grayscale_goodut,us-east-1:grayscale_goodut,6.25
+445,2026-07-13 19:34:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,6.25
+446,2026-07-13 19:34:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+447,2026-07-13 19:35:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,1.2166666666666666
+448,2026-07-13 19:35:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+449,2026-07-13 19:35:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+450,2026-07-13 19:35:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,232.0
+451,2026-07-13 19:35:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,175.0
+452,2026-07-13 19:35:00,relativeS3_resize,us-east-1:relativeS3_resize,2.9166666666666665
+453,2026-07-13 19:35:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+454,2026-07-13 19:35:00,relativeInv_resize,us-east-1:relativeInv_resize,0.9833333333333332
+455,2026-07-13 19:35:00,relativeS3_graycale,us-east-1:relativeS3_graycale,3.8666666666666663
+456,2026-07-13 19:35:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+457,2026-07-13 19:35:00,relativeS3_detect,us-east-1:relativeS3_detect,2.283333333333333
+458,2026-07-13 19:35:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,73.0
+459,2026-07-13 19:35:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+460,2026-07-13 19:35:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,48.0
+461,2026-07-13 19:35:00,grayscale_goodut,us-east-1:grayscale_goodut,1.2166666666666666
+462,2026-07-13 19:35:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,59.0
+463,2026-07-13 19:35:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+464,2026-07-13 19:35:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,137.0
+465,2026-07-13 19:35:00,relativeInv_detect,us-east-1:relativeInv_detect,0.8
+466,2026-07-13 19:35:00,detect_goodput,us-east-1:detect_goodput,0.8
+467,2026-07-13 19:35:00,resize_goodput,us-east-1:resize_goodput,0.9833333333333332
+468,2026-07-13 19:36:00,relativeS3_resize,us-east-1:relativeS3_resize,0.0666666666666666
+469,2026-07-13 19:36:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,17.0
+470,2026-07-13 19:36:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,4.0
+471,2026-07-13 19:36:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,11.0
+472,2026-07-13 19:36:00,relativeS3_graycale,us-east-1:relativeS3_graycale,0.1833333333333333
+473,2026-07-13 19:36:00,relativeS3_detect,us-east-1:relativeS3_detect,0.2833333333333333
+474,2026-07-13 19:44:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+475,2026-07-13 19:44:00,relativeS3_graycale,us-east-1:relativeS3_graycale,0.9166666666666666
+476,2026-07-13 19:44:00,detect_goodput,us-east-1:detect_goodput,1.7166666666666666
+477,2026-07-13 19:44:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+478,2026-07-13 19:44:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,180.0
+479,2026-07-13 19:44:00,grayscale_goodut,us-east-1:grayscale_goodut,3.0
+480,2026-07-13 19:44:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+481,2026-07-13 19:44:00,relativeS3_detect,us-east-1:relativeS3_detect,0.5166666666666667
+482,2026-07-13 19:44:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+483,2026-07-13 19:44:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+484,2026-07-13 19:44:00,relativeS3_resize,us-east-1:relativeS3_resize,1.0666666666666669
+485,2026-07-13 19:44:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+486,2026-07-13 19:44:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,64.0
+487,2026-07-13 19:44:00,relativeInv_resize,us-east-1:relativeInv_resize,2.8333333333333335
+488,2026-07-13 19:44:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,31.0
+489,2026-07-13 19:44:00,relativeInv_detect,us-east-1:relativeInv_detect,1.7166666666666666
+490,2026-07-13 19:44:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,103.0
+491,2026-07-13 19:44:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,170.0
+492,2026-07-13 19:44:00,resize_goodput,us-east-1:resize_goodput,2.8333333333333335
+493,2026-07-13 19:44:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,3.0
+494,2026-07-13 19:44:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,55.0
+495,2026-07-13 19:45:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,593.0
+496,2026-07-13 19:45:00,grayscale_goodut,us-east-1:grayscale_goodut,9.883333333333333
+497,2026-07-13 19:45:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+498,2026-07-13 19:45:00,detect_goodput,us-east-1:detect_goodput,6.466666666666667
+499,2026-07-13 19:45:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,539.0
+500,2026-07-13 19:45:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+501,2026-07-13 19:45:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+502,2026-07-13 19:45:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,388.0
+503,2026-07-13 19:45:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+504,2026-07-13 19:45:00,relativeInv_resize,us-east-1:relativeInv_resize,8.983333333333333
+505,2026-07-13 19:45:00,relativeInv_detect,us-east-1:relativeInv_detect,6.466666666666667
+506,2026-07-13 19:45:00,relativeS3_graycale,us-east-1:relativeS3_graycale,5.666666666666667
+507,2026-07-13 19:45:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,325.0
+508,2026-07-13 19:45:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,9.883333333333333
+509,2026-07-13 19:45:00,resize_goodput,us-east-1:resize_goodput,8.983333333333333
+510,2026-07-13 19:45:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+511,2026-07-13 19:45:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,340.0
+512,2026-07-13 19:45:00,relativeS3_detect,us-east-1:relativeS3_detect,3.85
+513,2026-07-13 19:45:00,relativeS3_resize,us-east-1:relativeS3_resize,5.416666666666667
+514,2026-07-13 19:45:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,231.0
+515,2026-07-13 19:45:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+516,2026-07-13 19:46:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+517,2026-07-13 19:46:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,444.0
+518,2026-07-13 19:46:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+519,2026-07-13 19:46:00,relativeS3_resize,us-east-1:relativeS3_resize,9.616666666666667
+520,2026-07-13 19:46:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,725.0
+521,2026-07-13 19:46:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,12.25
+522,2026-07-13 19:46:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+523,2026-07-13 19:46:00,detect_goodput,us-east-1:detect_goodput,7.4
+524,2026-07-13 19:46:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,612.0
+525,2026-07-13 19:46:00,relativeInv_resize,us-east-1:relativeInv_resize,10.2
+526,2026-07-13 19:46:00,relativeS3_graycale,us-east-1:relativeS3_graycale,12.083333333333334
+527,2026-07-13 19:46:00,grayscale_goodut,us-east-1:grayscale_goodut,12.25
+528,2026-07-13 19:46:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,430.0
+529,2026-07-13 19:46:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+530,2026-07-13 19:46:00,relativeInv_detect,us-east-1:relativeInv_detect,7.4
+531,2026-07-13 19:46:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,735.0
+532,2026-07-13 19:46:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+533,2026-07-13 19:46:00,resize_goodput,us-east-1:resize_goodput,10.2
+534,2026-07-13 19:46:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+535,2026-07-13 19:46:00,relativeS3_detect,us-east-1:relativeS3_detect,7.166666666666667
+536,2026-07-13 19:46:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,577.0
+537,2026-07-13 19:47:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1226.0
+538,2026-07-13 19:47:00,relativeInv_resize,us-east-1:relativeInv_resize,29.1
+539,2026-07-13 19:47:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+540,2026-07-13 19:47:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,1127.0
+541,2026-07-13 19:47:00,relativeInv_detect,us-east-1:relativeInv_detect,20.433333333333337
+542,2026-07-13 19:47:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,1974.0
+543,2026-07-13 19:47:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+544,2026-07-13 19:47:00,resize_goodput,us-east-1:resize_goodput,27.95
+545,2026-07-13 19:47:00,relativeS3_graycale,us-east-1:relativeS3_graycale,18.783333333333335
+546,2026-07-13 19:47:00,relativeS3_resize,us-east-1:relativeS3_resize,16.933333333333334
+547,2026-07-13 19:47:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+548,2026-07-13 19:47:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+549,2026-07-13 19:47:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,69.0
+550,2026-07-13 19:47:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,32.9
+551,2026-07-13 19:47:00,relativeS3_detect,us-east-1:relativeS3_detect,11.966666666666669
+552,2026-07-13 19:47:00,detect_goodput,us-east-1:detect_goodput,20.433333333333337
+553,2026-07-13 19:47:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,1746.0
+554,2026-07-13 19:47:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,1016.0
+555,2026-07-13 19:47:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,718.0
+556,2026-07-13 19:47:00,grayscale_goodut,us-east-1:grayscale_goodut,32.9
+557,2026-07-13 19:47:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+558,2026-07-13 19:48:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1483.0
+559,2026-07-13 19:48:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+560,2026-07-13 19:48:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2297.0
+561,2026-07-13 19:48:00,relativeInv_resize,us-east-1:relativeInv_resize,35.96666666666667
+562,2026-07-13 19:48:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+563,2026-07-13 19:48:00,detect_goodput,us-east-1:detect_goodput,25.833333333333332
+564,2026-07-13 19:48:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+565,2026-07-13 19:48:00,grayscale_goodut,us-east-1:grayscale_goodut,39.2
+566,2026-07-13 19:48:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,2050.0
+567,2026-07-13 19:48:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+568,2026-07-13 19:48:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+569,2026-07-13 19:48:00,relativeS3_resize,us-east-1:relativeS3_resize,34.166666666666664
+570,2026-07-13 19:48:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2158.0
+571,2026-07-13 19:48:00,relativeS3_graycale,us-east-1:relativeS3_graycale,38.28333333333333
+572,2026-07-13 19:48:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,36.0
+573,2026-07-13 19:48:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1550.0
+574,2026-07-13 19:48:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2352.0
+575,2026-07-13 19:48:00,relativeInv_detect,us-east-1:relativeInv_detect,25.833333333333332
+576,2026-07-13 19:48:00,resize_goodput,us-east-1:resize_goodput,35.36666666666667
+577,2026-07-13 19:48:00,relativeS3_detect,us-east-1:relativeS3_detect,24.716666666666665
+578,2026-07-13 19:48:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,39.2
+579,2026-07-13 19:49:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1516.0
+580,2026-07-13 19:49:00,resize_goodput,us-east-1:resize_goodput,34.666666666666664
+581,2026-07-13 19:49:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2138.0
+582,2026-07-13 19:49:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,2140.0
+583,2026-07-13 19:49:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+584,2026-07-13 19:49:00,detect_goodput,us-east-1:detect_goodput,25.116666666666667
+585,2026-07-13 19:49:00,relativeS3_resize,us-east-1:relativeS3_resize,35.666666666666664
+586,2026-07-13 19:49:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+587,2026-07-13 19:49:00,relativeS3_detect,us-east-1:relativeS3_detect,25.266666666666666
+588,2026-07-13 19:49:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,38.81666666666667
+589,2026-07-13 19:49:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2357.0
+590,2026-07-13 19:49:00,relativeS3_graycale,us-east-1:relativeS3_graycale,39.28333333333333
+591,2026-07-13 19:49:00,relativeInv_resize,us-east-1:relativeInv_resize,35.63333333333333
+592,2026-07-13 19:49:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1507.0
+593,2026-07-13 19:49:00,grayscale_goodut,us-east-1:grayscale_goodut,38.81666666666667
+594,2026-07-13 19:49:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2329.0
+595,2026-07-13 19:49:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+596,2026-07-13 19:49:00,relativeInv_detect,us-east-1:relativeInv_detect,25.116666666666667
+597,2026-07-13 19:49:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+598,2026-07-13 19:49:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,4.0
+599,2026-07-13 19:49:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,54.0
+600,2026-07-13 19:50:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,32.0
+601,2026-07-13 19:50:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,2286.0
+602,2026-07-13 19:50:00,resize_goodput,us-east-1:resize_goodput,34.68333333333333
+603,2026-07-13 19:50:00,relativeS3_resize,us-east-1:relativeS3_resize,36.1
+604,2026-07-13 19:50:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,2367.0
+605,2026-07-13 19:50:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,2166.0
+606,2026-07-13 19:50:00,relativeS3_detect,us-east-1:relativeS3_detect,24.5
+607,2026-07-13 19:50:00,relativeInv_detect,us-east-1:relativeInv_detect,24.9
+608,2026-07-13 19:50:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+609,2026-07-13 19:50:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+610,2026-07-13 19:50:00,grayscale_goodut,us-east-1:grayscale_goodut,39.45
+611,2026-07-13 19:50:00,relativeInv_resize,us-east-1:relativeInv_resize,35.233333333333334
+612,2026-07-13 19:50:00,relativeS3_graycale,us-east-1:relativeS3_graycale,38.1
+613,2026-07-13 19:50:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,1494.0
+614,2026-07-13 19:50:00,detect_goodput,us-east-1:detect_goodput,24.9
+615,2026-07-13 19:50:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,39.45
+616,2026-07-13 19:50:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,1.0
+617,2026-07-13 19:50:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+618,2026-07-13 19:50:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+619,2026-07-13 19:50:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,2114.0
+620,2026-07-13 19:50:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1470.0
+621,2026-07-13 19:51:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,27.0
+622,2026-07-13 19:51:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+623,2026-07-13 19:51:00,resize_goodput,us-east-1:resize_goodput,16.133333333333333
+624,2026-07-13 19:51:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,1967.0
+625,2026-07-13 19:51:00,relativeS3_graycale,us-east-1:relativeS3_graycale,32.78333333333333
+626,2026-07-13 19:51:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,18.666666666666668
+627,2026-07-13 19:51:00,relativeS3_resize,us-east-1:relativeS3_resize,27.9
+628,2026-07-13 19:51:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,1120.0
+629,2026-07-13 19:51:00,relativeS3_detect,us-east-1:relativeS3_detect,21.233333333333334
+630,2026-07-13 19:51:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+631,2026-07-13 19:51:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,740.0
+632,2026-07-13 19:51:00,relativeInv_detect,us-east-1:relativeInv_detect,12.333333333333334
+633,2026-07-13 19:51:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+634,2026-07-13 19:51:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,1674.0
+635,2026-07-13 19:51:00,relativeInv_resize,us-east-1:relativeInv_resize,16.583333333333332
+636,2026-07-13 19:51:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,995.0
+637,2026-07-13 19:51:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+638,2026-07-13 19:51:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+639,2026-07-13 19:51:00,detect_goodput,us-east-1:detect_goodput,12.333333333333334
+640,2026-07-13 19:51:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,1274.0
+641,2026-07-13 19:51:00,grayscale_goodut,us-east-1:grayscale_goodut,18.666666666666668
+642,2026-07-13 19:52:00,grayscale_goodut,us-east-1:grayscale_goodut,12.05
+643,2026-07-13 19:52:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+644,2026-07-13 19:52:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,12.05
+645,2026-07-13 19:52:00,relativeS3_resize,us-east-1:relativeS3_resize,12.083333333333334
+646,2026-07-13 19:52:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,723.0
+647,2026-07-13 19:52:00,resize_goodput,us-east-1:resize_goodput,10.566666666666666
+648,2026-07-13 19:52:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+649,2026-07-13 19:52:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+650,2026-07-13 19:52:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,435.0
+651,2026-07-13 19:52:00,relativeS3_detect,us-east-1:relativeS3_detect,8.616666666666667
+652,2026-07-13 19:52:00,detect_goodput,us-east-1:detect_goodput,7.25
+653,2026-07-13 19:52:00,S3_gsc,us-east-1:AWS/S3 BucketName:image-microservices-ms-grayscale-in-<ACCOUNT_ID> FilterId:Traffic_incoming PutRequests Sum 60,849.0
+654,2026-07-13 19:52:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+655,2026-07-13 19:52:00,s3_dtc,us-east-1:AWS/S3 BucketName:image-microservices-ms-detect-in-<ACCOUNT_ID> FilterId:Traffic_in_detect PutRequests Sum 60,517.0
+656,2026-07-13 19:52:00,relativeS3_graycale,us-east-1:relativeS3_graycale,14.15
+657,2026-07-13 19:52:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,634.0
+658,2026-07-13 19:52:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+659,2026-07-13 19:52:00,relativeInv_detect,us-east-1:relativeInv_detect,7.25
+660,2026-07-13 19:52:00,s3_rsz,us-east-1:AWS/S3 BucketName:image-microservices-ms-resize-in-<ACCOUNT_ID> FilterId:File_upload_resize PutRequests Sum 60,725.0
+661,2026-07-13 19:52:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+662,2026-07-13 19:52:00,relativeInv_resize,us-east-1:relativeInv_resize,10.566666666666666
+663,2026-07-13 19:53:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,207.0
+664,2026-07-13 19:53:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,6.133333333333334
+665,2026-07-13 19:53:00,relativeInv_resize,us-east-1:relativeInv_resize,5.383333333333334
+666,2026-07-13 19:53:00,relativeInv_detect,us-east-1:relativeInv_detect,3.45
+667,2026-07-13 19:53:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0
+668,2026-07-13 19:53:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+669,2026-07-13 19:53:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+670,2026-07-13 19:53:00,detect_goodput,us-east-1:detect_goodput,3.45
+671,2026-07-13 19:53:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,368.0
+672,2026-07-13 19:53:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+673,2026-07-13 19:53:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+674,2026-07-13 19:53:00,resize_goodput,us-east-1:resize_goodput,5.383333333333334
+675,2026-07-13 19:53:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+676,2026-07-13 19:53:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,323.0
+677,2026-07-13 19:53:00,grayscale_goodut,us-east-1:grayscale_goodut,6.133333333333334
+678,2026-07-13 19:54:00,rinv,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Invocations Sum 60,43.0
+679,2026-07-13 19:54:00,dthr,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Throttles Sum 60,0.0
+680,2026-07-13 19:54:00,detect_goodput,us-east-1:detect_goodput,0.6833333333333333
+681,2026-07-13 19:54:00,rer,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Errors Sum 60,0.0
+682,2026-07-13 19:54:00,relativeInv_resize,us-east-1:relativeInv_resize,0.7166666666666667
+683,2026-07-13 19:54:00,resize_goodput,us-east-1:resize_goodput,0.7166666666666667
+684,2026-07-13 19:54:00,ger,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Errors Sum 60,0.0
+685,2026-07-13 19:54:00,relativeInv_detect,us-east-1:relativeInv_detect,0.6833333333333333
+686,2026-07-13 19:54:00,der,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Errors Sum 60,0.0
+687,2026-07-13 19:54:00,ginv,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Invocations Sum 60,57.0
+688,2026-07-13 19:54:00,dinv,us-east-1:AWS/Lambda FunctionName:image-microservices-detect Invocations Sum 60,41.0
+689,2026-07-13 19:54:00,relativeInv_grayscale,us-east-1:relativeInv_grayscale,0.95
+690,2026-07-13 19:54:00,rthr,us-east-1:AWS/Lambda FunctionName:image-microservices-resize Throttles Sum 60,0.0
+691,2026-07-13 19:54:00,grayscale_goodut,us-east-1:grayscale_goodut,0.95
+692,2026-07-13 19:54:00,gthr,us-east-1:AWS/Lambda FunctionName:image-microservices-grayscale Throttles Sum 60,0.0

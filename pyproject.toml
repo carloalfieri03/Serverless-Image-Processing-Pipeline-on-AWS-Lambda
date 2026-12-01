@@ -1,0 +1,9 @@
+[project]
+name = "cloud-image-pipeline-analysis"
+version = "0.1.0"
+description = "CloudWatch metrics analysis for the serverless image-processing pipeline"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "seaborn>=0.13.2",
+]

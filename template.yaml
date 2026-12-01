@@ -13,7 +13,7 @@ Parameters:
 
   GrayscaleMemorySize:
     Type: Number
-    Default: 512
+    Default: 1024
 
   DetectMemorySize:
     Type: Number

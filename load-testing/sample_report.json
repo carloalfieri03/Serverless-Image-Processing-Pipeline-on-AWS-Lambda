@@ -1,0 +1,240 @@
+{
+  "intermediate": [
+    {
+      "counters": {
+        "vusers.created_by_name.Copy S3 objects to trigger Lambdas": 50,
+        "vusers.created": 50,
+        "s3_copy.success": 48,
+        "vusers.failed": 0,
+        "vusers.completed": 48
+      },
+      "rates": {},
+      "firstCounterAt": 1783646615041,
+      "firstHistogramAt": 1783646615379,
+      "lastCounterAt": 1783646619952,
+      "lastHistogramAt": 1783646619952,
+      "firstMetricAt": 1783646615041,
+      "lastMetricAt": 1783646619952,
+      "period": "1783646610000",
+      "summaries": {
+        "s3_copy.latency_ms": {
+          "min": 101,
+          "max": 1396,
+          "count": 48,
+          "mean": 288.5,
+          "p50": 175.9,
+          "median": 175.9,
+          "p75": 407.5,
+          "p90": 468.8,
+          "p95": 528.6,
+          "p99": 742.6,
+          "p999": 742.6
+        },
+        "vusers.session_length": {
+          "min": 101.1,
+          "max": 1397,
+          "count": 48,
+          "mean": 288.8,
+          "p50": 179.5,
+          "median": 179.5,
+          "p75": 407.5,
+          "p90": 468.8,
+          "p95": 528.6,
+          "p99": 742.6,
+          "p999": 742.6
+        }
+      },
+      "histograms": {
+        "s3_copy.latency_ms": {
+          "min": 101,
+          "max": 1396,
+          "count": 48,
+          "mean": 288.5,
+          "p50": 175.9,
+          "median": 175.9,
+          "p75": 407.5,
+          "p90": 468.8,
+          "p95": 528.6,
+          "p99": 742.6,
+          "p999": 742.6
+        },
+        "vusers.session_length": {
+          "min": 101.1,
+          "max": 1397,
+          "count": 48,
+          "mean": 288.8,
+          "p50": 179.5,
+          "median": 179.5,
+          "p75": 407.5,
+          "p90": 468.8,
+          "p95": 528.6,
+          "p99": 742.6,
+          "p999": 742.6
+        }
+      }
+    },
+    {
+      "counters": {
+        "vusers.created_by_name.Copy S3 objects to trigger Lambdas": 50,
+        "vusers.created": 50,
+        "s3_copy.success": 52,
+        "vusers.failed": 0,
+        "vusers.completed": 52
+      },
+      "rates": {},
+      "firstCounterAt": 1783646620040,
+      "firstHistogramAt": 1783646620079,
+      "lastCounterAt": 1783646625168,
+      "lastHistogramAt": 1783646625168,
+      "firstMetricAt": 1783646620040,
+      "lastMetricAt": 1783646625168,
+      "period": "1783646620000",
+      "summaries": {
+        "s3_copy.latency_ms": {
+          "min": 76,
+          "max": 869,
+          "count": 52,
+          "mean": 275.9,
+          "p50": 214.9,
+          "median": 214.9,
+          "p75": 354.3,
+          "p90": 459.5,
+          "p95": 561.2,
+          "p99": 632.8,
+          "p999": 632.8
+        },
+        "vusers.session_length": {
+          "min": 76.3,
+          "max": 868.3,
+          "count": 52,
+          "mean": 276,
+          "p50": 214.9,
+          "median": 214.9,
+          "p75": 354.3,
+          "p90": 459.5,
+          "p95": 561.2,
+          "p99": 632.8,
+          "p999": 632.8
+        }
+      },
+      "histograms": {
+        "s3_copy.latency_ms": {
+          "min": 76,
+          "max": 869,
+          "count": 52,
+          "mean": 275.9,
+          "p50": 214.9,
+          "median": 214.9,
+          "p75": 354.3,
+          "p90": 459.5,
+          "p95": 561.2,
+          "p99": 632.8,
+          "p999": 632.8
+        },
+        "vusers.session_length": {
+          "min": 76.3,
+          "max": 868.3,
+          "count": 52,
+          "mean": 276,
+          "p50": 214.9,
+          "median": 214.9,
+          "p75": 354.3,
+          "p90": 459.5,
+          "p95": 561.2,
+          "p99": 632.8,
+          "p999": 632.8
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "counters": {
+      "vusers.created_by_name.Copy S3 objects to trigger Lambdas": 100,
+      "vusers.created": 100,
+      "s3_copy.success": 100,
+      "vusers.failed": 0,
+      "vusers.completed": 100
+    },
+    "rates": {},
+    "firstCounterAt": 1783646615041,
+    "firstHistogramAt": 1783646615379,
+    "lastCounterAt": 1783646625168,
+    "lastHistogramAt": 1783646625168,
+    "firstMetricAt": 1783646615041,
+    "lastMetricAt": 1783646625168,
+    "period": 1783646620000,
+    "summaries": {
+      "s3_copy.latency_ms": {
+        "min": 76,
+        "max": 1396,
+        "count": 100,
+        "mean": 281.9,
+        "p50": 210.6,
+        "median": 210.6,
+        "p75": 376.2,
+        "p90": 487.9,
+        "p95": 561.2,
+        "p99": 871.5,
+        "p999": 871.5
+      },
+      "vusers.session_length": {
+        "min": 76.3,
+        "max": 1397,
+        "count": 100,
+        "mean": 282.2,
+        "p50": 210.6,
+        "median": 210.6,
+        "p75": 376.2,
+        "p90": 487.9,
+        "p95": 561.2,
+        "p99": 871.5,
+        "p999": 871.5
+      }
+    },
+    "histograms": {
+      "s3_copy.latency_ms": {
+        "min": 76,
+        "max": 1396,
+        "count": 100,
+        "mean": 281.9,
+        "p50": 210.6,
+        "median": 210.6,
+        "p75": 376.2,
+        "p90": 487.9,
+        "p95": 561.2,
+        "p99": 871.5,
+        "p999": 871.5
+      },
+      "vusers.session_length": {
+        "min": 76.3,
+        "max": 1397,
+        "count": 100,
+        "mean": 282.2,
+        "p50": 210.6,
+        "median": 210.6,
+        "p75": 376.2,
+        "p90": 487.9,
+        "p95": 561.2,
+        "p99": 871.5,
+        "p999": 871.5
+      }
+    }
+  },
+  "testId": "tam7c_6dygyace8nzh5zhkp6pp4byq59cyp_n37e",
+  "metadata": {
+    "tags": [
+      {
+        "name": "name",
+        "value": "artillery.yaml"
+      }
+    ],
+    "count": 1,
+    "region": "us-east-1",
+    "cluster": "artilleryio-cluster",
+    "artilleryVersion": {
+      "core": "2.0.33",
+      "pro": "2.0.33"
+    }
+  },
+  "ensure": []
+}
