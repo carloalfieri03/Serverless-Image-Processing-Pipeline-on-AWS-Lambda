@@ -1,0 +1,113 @@
+# Load test for the image-processing pipeline.
+# Each virtual user copies one test image into one of the three input buckets,
+# which triggers the matching Lambda (see s3_upload_processor.js for the traffic mix).
+#
+# Pick a traffic profile with -e:
+#   npx artillery run-fargate --region us-east-1 --task-role-name LabRole \
+#       -e burst --output report.json artillery.yaml
+
+config:
+  # Artillery requires a target even though requests go to S3 through the processor
+  target: "http://dummy.local"
+  processor: "./s3_upload_processor.js"
+  payload:
+    path: "dati_resampled.csv"
+
+  environments:
+
+    # Ordinary traffic: constant load
+    average:
+      phases:
+        - duration: 300          # 5 minutes
+          arrivalRate: 300
+
+    # Step traffic: warm-up, ramp to near capacity, hold, cool down
+    step:
+      phases:
+        - duration: 60           # 1 minute warm-up
+          arrivalRate: 50
+          name: "Phase 1: Warm-up"
+        - duration: 120          # 2 minutes ramp-up from 50 to 450 RPS
+          arrivalRate: 50
+          rampTo: 450
+          name: "Phase 2: Ramp-up"
+        - duration: 300          # 5 minutes steady state (~85% of the limit)
+          arrivalRate: 450
+          name: "Phase 3: Steady High Load"
+        - duration: 60           # 1 minute ramp-down back to 50 RPS
+          arrivalRate: 450
+          rampTo: 50
+          name: "Phase 4: Cooldown"
+
+    # Burst traffic: three 20 s spikes above the 531 RPS limit
+    burst:
+      phases:
+        - duration: 60
+          arrivalRate: 50
+          name: "Baseline 1"
+        - duration: 20
+          arrivalRate: 600       # intentionally exceeds the 531 RPS limit
+          name: "Burst 1 (Stress)"
+        - duration: 60
+          arrivalRate: 50
+          name: "Recovery 1"
+        - duration: 20
+          arrivalRate: 600
+          name: "Burst 2 (Stress)"
+        - duration: 60
+          arrivalRate: 50
+          name: "Recovery 2"
+        - duration: 20
+          arrivalRate: 600
+          name: "Burst 3 (Stress)"
+        - duration: 60
+          arrivalRate: 50
+          name: "Final Recovery"
+
+    # Earlier profiles sized for a 109 RPS capacity limit
+    low-average:
+      phases:
+        - duration: 60
+          arrivalRate: 10
+          name: "Phase 1: Warm-up"
+        - duration: 60
+          arrivalRate: 20
+          name: "Phase 2: Normal Load"
+        - duration: 180          # 3 minutes at ~80% of capacity
+          arrivalRate: 90
+          name: "Phase 3: Peak sustained traffic"
+        - duration: 60
+          arrivalRate: 20
+          name: "Phase 4: Decrease"
+        - duration: 60
+          arrivalRate: 10
+          name: "Phase 5: Cool down"
+
+    low-burst:
+      phases:
+        - duration: 60
+          arrivalRate: 20
+          name: "Baseline 1"
+        - duration: 60
+          arrivalRate: 130       # intentionally exceeds the 109 RPS limit, forcing S3 event queuing
+          name: "Burst 1"
+        - duration: 60
+          arrivalRate: 20        # Lambda processes the backlog here
+          name: "Recovery 1"
+        - duration: 60
+          arrivalRate: 130
+          name: "Burst 2"
+        - duration: 60
+          arrivalRate: 20
+          name: "Recovery 2"
+        - duration: 60
+          arrivalRate: 130
+          name: "Burst 3"
+        - duration: 60
+          arrivalRate: 20
+          name: "Final Recovery"
+
+scenarios:
+  - name: "Copy S3 objects to trigger Lambdas"
+    flow:
+      - function: "uploadImage"

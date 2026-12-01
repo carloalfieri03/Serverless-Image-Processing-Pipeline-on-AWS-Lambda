@@ -8,10 +8,11 @@ const SOURCE_BUCKET = "artillery-testingimages";
 
 
 
+// Replace <ACCOUNT_ID> with your AWS account ID (bucket names come from template.yaml)
 const TARGET_BUCKETS = [
-  "image-microservices-ms-detect-in-279761856149",
-  "image-microservices-ms-resize-in-279761856149",
-  "image-microservices-ms-grayscale-in-279761856149"
+  "image-microservices-ms-detect-in-<ACCOUNT_ID>",
+  "image-microservices-ms-resize-in-<ACCOUNT_ID>",
+  "image-microservices-ms-grayscale-in-<ACCOUNT_ID>"
 ];
 /// 
 

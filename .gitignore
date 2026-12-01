@@ -3,3 +3,8 @@ local_output/*
 !local_output/.gitkeep
 *.jpg
 node_modules/
+.DS_Store
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+load-testing/failed_keys.log
